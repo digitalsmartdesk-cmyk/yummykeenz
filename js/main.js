@@ -5,7 +5,8 @@
     { name: "Tangy Chana Jor", tagline: "Lime, tamarind & crunch — a zesty chaat-style favourite.", img: "assets/flavor3.jpg", alt: "Tangy Chana Jor pack", category: "Tangy & Zesty", tint: "#6E2A8E" },
     { name: "Masala Peanut Mix", tagline: "A savoury peanut crunch loaded with real roasted peanuts.", img: "assets/flavor4.jpg", alt: "Masala Peanut Mix pack", category: "Peanut Crunch", tint: "#D46A1E" },
     { name: "Cornflake Chivda", tagline: "Light flakes, big crunch — a breezy coastal-style chivda.", img: "assets/flavor5.jpg", alt: "Cornflake Chivda pack", category: "Light & Crunchy", tint: "#1E7FB8" },
-    { name: "Bikaneri Sev Mix", tagline: "Fine sev, bold spice — the royal Rajasthani classic.", img: "assets/flavor6.jpg", alt: "Bikaneri Sev Mix pack", category: "Royal Rajasthani", tint: "#B5431E" }
+    { name: "Bikaneri Sev Mix", tagline: "Fine sev, bold spice — the royal Rajasthani classic.", img: "assets/flavor6.jpg", alt: "Bikaneri Sev Mix pack", category: "Royal Rajasthani", tint: "#B5431E" },
+    { name: "Bhel Puri Namkeen Mix", tagline: "Puffed rice, sev & chopped veggies — Mumbai's favourite chaat, straight from the pouch.", img: "assets/flavor7.jpg", alt: "Bhel Puri Namkeen Mix pack", category: "Street Food Chaat", tint: "#0F7A6B" }
   ];
 
   var toppers = [
